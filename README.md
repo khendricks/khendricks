@@ -47,21 +47,6 @@ Pathbits was a good project, but I saw no usage, so I archived it to stop paying
 </tr>
 </table>
 
-## Tools
-
-<table width="100%">
-<tr>
-<th width="44%" align="center" valign="middle"><div align="center">&nbsp;<br><img src="https://raw.githubusercontent.com/khendricks/khendricks/main/assets/spacer.png" width="340" height="1" /></div></th>
-<th width="28%" align="center" valign="middle"><div align="center">Status<br><img src="https://raw.githubusercontent.com/khendricks/khendricks/main/assets/spacer.png" width="230" height="1" /></div></th>
-<th width="28%" align="center" valign="middle"><div align="center">Source<br><img src="https://raw.githubusercontent.com/khendricks/khendricks/main/assets/spacer.png" width="230" height="1" /></div></th>
-</tr>
-<tr>
-<td width="44%" align="center" valign="middle"><div align="center"><b>resumes</b><br><sub>JSON in, tailored resume &amp; cover letter PDFs out</sub></div></td>
-<td width="28%" align="center" valign="middle"><div align="center"><sub>&mdash;</sub></div></td>
-<td width="28%" align="center" valign="middle"><div align="center"><a href="https://github.com/khendricks/resumes"><img src="https://img.shields.io/badge/private_repo-52334F?style=for-the-badge&labelColor=15161A&logo=github&logoColor=F4F6F2" /></a></div></td>
-</tr>
-</table>
-
 ## Games
 
 <table width="100%">
