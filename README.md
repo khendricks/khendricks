@@ -23,6 +23,11 @@
 <td width="28%" align="center" valign="middle"><div align="center"><a href="https://www.lunarturtle.com/"><img src="https://img.shields.io/badge/lunarturtle.com-33523F?style=for-the-badge&labelColor=15161A&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjRGNkYyIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkiLz48cGF0aCBkPSJNMyAxMmgxOCIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNCIgcnk9IjkiLz48L3N2Zz4=" /></a></div></td>
 <td width="28%" align="center" valign="middle"><div align="center"><a href="https://github.com/Lunar-Turtle-LLC/lunar-turtle-marketing-site"><img src="https://img.shields.io/badge/private_repo-52334F?style=for-the-badge&labelColor=15161A&logo=github&logoColor=F4F6F2" /></a></div></td>
 </tr>
+<tr>
+<td width="44%" align="center" valign="middle"><div align="center"><b>Tools by Lunar Turtle</b></div></td>
+<td width="28%" align="center" valign="middle"><div align="center"><a href="https://tools.lunarturtle.com/"><img src="https://img.shields.io/badge/tools.lunarturtle.com-33523F?style=for-the-badge&labelColor=15161A&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjRGNkYyIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkiLz48cGF0aCBkPSJNMyAxMmgxOCIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNCIgcnk9IjkiLz48L3N2Zz4=" /></a></div></td>
+<td width="28%" align="center" valign="middle"><div align="center"><a href="https://github.com/Lunar-Turtle-LLC/lunar-turtle-tools"><img src="https://img.shields.io/badge/private_repo-52334F?style=for-the-badge&labelColor=15161A&logo=github&logoColor=F4F6F2" /></a></div></td>
+</tr>
 </table>
 
 ## Pathbits
